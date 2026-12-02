@@ -6,7 +6,6 @@ const translations = {
   ru: {
     online: "ОНЛАЙН-МАГАЗИН",
     slogan: "Уют начинается с деталей",
-    sectionTitle: "БУДЕМ РАДЫ ВАС ВИДЕТЬ",
 
     adminTitle: "Написать админу",
     adminDescription: "Заказы, вопросы и консультация",
@@ -29,7 +28,6 @@ const translations = {
   uz: {
     online: "ONLAYN DO‘KON",
     slogan: "Qulaylik kichik detallardan boshlanadi",
-    sectionTitle: "SIZNI KO‘RISHDAN XURSANDMIZ",
 
     adminTitle: "Adminga yozish",
     adminDescription: "Buyurtmalar, savollar va maslahat",
@@ -52,7 +50,6 @@ const translations = {
   en: {
     online: "ONLINE STORE",
     slogan: "Comfort starts with the details",
-    sectionTitle: "WE ARE HAPPY TO SEE YOU",
 
     adminTitle: "Contact Admin",
     adminDescription: "Orders, questions and assistance",
