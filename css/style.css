@@ -128,14 +128,14 @@ a {
 
 .hero {
   text-align: center;
-  margin-bottom: 15px;
+  margin-bottom: clamp(10px, 1vw, 16px);
   animation: appear 0.8s ease both;
 }
 
 .logo-scene {
   width: 100px;
   height: 100px;
-  margin: 0 auto 15px;
+  margin: 0 auto clamp(10px, 1vw, 16px);
   position: relative;
   perspective: 700px;
 }
@@ -192,7 +192,7 @@ a {
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 2px;
-  margin-bottom: 15px;
+  margin-bottom: clamp(10px, 1vw, 16px);
 }
 
 .status-dot {
@@ -259,7 +259,7 @@ a {
 .links {
   display: flex;
   flex-direction: column;
-  gap: 15px;
+  gap: clamp(10px, 1vw, 16px);
 }
 
 .section-label {
@@ -415,7 +415,7 @@ a {
 }
 
 .footer {
-  margin-top: 15px;
+  margin-top: clamp(10px, 1vw, 16px);
   text-align: center;
   animation: appear 1s ease both;
 }
@@ -482,10 +482,6 @@ a {
     padding: 30px 18px 35px;
   }
 
-  .hero {
-    margin-bottom: 30px;
-  }
-
   .logo-scene {
     width: 100px;
     height: 100px;
@@ -546,7 +542,7 @@ a {
   gap: 5px;
 
   width: fit-content;
-  margin: 10px auto;
+  margin: clamp(10px, 1vw, 16px) auto;
   padding: 5px;
 
   border: 1px solid var(--border);
@@ -614,10 +610,4 @@ a {
 
 [data-i18n].text-changing {
   opacity: 0;
-}
-
-@media (max-width: 480px) {
-  .language-switcher {
-    margin-bottom: 24px;
-  }
 }
