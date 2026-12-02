@@ -33,7 +33,7 @@ const translations = {
     adminDescription: "Buyurtmalar, savollar va maslahat",
 
     channelTitle: "Telegram kanalimiz",
-    channelDescription: "Yangiliklar, kolleksiyalar va maxsus takliflar",
+    channelDescription: "Yangiliklar, kolleksiyalar va chegirmalar",
 
     instagramTitle: "Instagram sahifamiz",
     instagramDescription: "Rasmlar, videolar va mijozlar fikrlari",
@@ -55,7 +55,7 @@ const translations = {
     adminDescription: "Orders, questions and assistance",
 
     channelTitle: "Our Telegram Channel",
-    channelDescription: "New arrivals, collections and special offers",
+    channelDescription: "New arrivals, collections and sales",
 
     instagramTitle: "Our Instagram",
     instagramDescription: "Photos, videos and customer reviews",
