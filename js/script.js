@@ -16,7 +16,8 @@ const translations = {
     instagramTitle: "Наш Instagram",
     instagramDescription: "Фото, видео и отзывы покупателей",
 
-    phoneTitle: "Позвонить нам",
+    phoneTitle: "Вход в магазин Uzum",
+    phoneDescription: "Товары и акции",
 
     delivery: "Доставка по всему Узбекистану",
     footerText: "С теплом к вашему дому",
@@ -38,7 +39,8 @@ const translations = {
     instagramTitle: "Instagram sahifamiz",
     instagramDescription: "Rasmlar, videolar va mijozlar fikrlari",
 
-    phoneTitle: "Bizga qo‘ng‘iroq qiling",
+    phoneTitle: "Uzumdagi do'konga kirish",
+    phoneDescription: "Tovarlar va chegirmalar",
 
     delivery: "Butun O‘zbekiston bo‘ylab yetkazib berish",
     footerText: "Uyingizga mehr bilan",
@@ -60,7 +62,8 @@ const translations = {
     instagramTitle: "Our Instagram",
     instagramDescription: "Photos, videos and customer reviews",
 
-    phoneTitle: "Call Us",
+    phoneTitle: "Entering the shop on Uzum",
+    phoneDescription: "Products and promotions",
 
     delivery: "Delivery across Uzbekistan",
     footerText: "With warmth for your home",
